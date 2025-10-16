@@ -1,0 +1,6 @@
+"But Excel spreadsheets are tricky, because they can hide all kinds of things under their numbers. This opacity causes risks. One study by a researcher at the University of Hawaii found that 88 percent of spreadsheets [contain errors]"
+"This led to much cursing from individuals who’d spent $1,000 or more on a computer and now had to figure out how to stop the antivirus software from nagging them to pay up."
+"Maybe you’re reading this in print. No shame in that. In fact, thank you. The paper is the artifact of digital processes. Remember how we put that “a” on screen? See if you can get from some sleepy writer typing that letter on a keyboard in Brooklyn, N.Y., to the paper under your thumb. What framed that fearful symmetry?"
+"Thinking this way will teach you two things about computers: One, there’s no magic, no matter how much it looks like there is. There’s just work to make things look like magic. And two, it’s crazy in there."
+
+This reading is a really good reference for understanding the necessary steps to becoming a good programmer. Especially with the anecdotes on how beginners should try and be up to date with leading coding languages and experimenting with libraries as they go. I think the reading resonated with me because like the writer, code does 
